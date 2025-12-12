@@ -138,6 +138,12 @@ const routes = [
         component: () => import('@/Pages/BusinessInformation.vue'),
         
       },
+      {
+        path: '/pdf',
+        name: 'Pdf',
+        component: () => import('@/Pages/Pdf.vue'),
+        
+      },
       
 ];
 

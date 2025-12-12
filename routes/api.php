@@ -45,6 +45,9 @@ Route::middleware('auth:sanctum')->get('/verify-token', function (Request $reque
 });
 
 
+Route::get('/pdf', function(){
+    return view('pages/Pdf');
+});
 
 
 
@@ -160,7 +163,6 @@ Route::middleware('auth:sanctum')->group(function () {
 
     
 });
-
 
 
 
